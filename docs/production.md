@@ -360,6 +360,13 @@ observation timestamp, with the current month marked partial.
 The incident comparison can exclude task 40856. See
 [Compute efficiency history](https://github.com/BNLNPPS/swf-monitor/blob/infra/baseline-v46/docs/COMPUTE_EFFICIENCY.md).
 
+Site compute usage and the daily assessment report CPU efficiency: used
+core-hours over allocated core-hours. PanDA's CPU time for an Event Service
+job covers only the pilot's own process, so such a job's used core-hours are
+its allocation times the measured share of its cores spent processing events
+whose output was saved, the measure compute efficiency applies to Event
+Service jobs.
+
 Shared pure drawing modules supply the finished/failed proportions and
 trend geometry, including hourly-rate conversion from the feed's bin
 duration. Each display retains its own layout and drawing adapter. The

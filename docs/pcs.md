@@ -23,7 +23,10 @@ Four tag types classify the stages of production — physics (p), event generati
 reconstruction (r) — organized under physics categories, each tag carrying a parameter set appropriate to its type.
 The fifth type, background (k), is an orthogonal overlay: backgrounds compose into datasets alongside the stage tags,
 keeping signal and background configurations independent and avoiding the tag explosion of signal-background
-combinatorics.
+combinatorics. A standalone background sample, such as synchrotron radiation (SYNRAD) or beam-gas EVGEN produced in
+its own right, is a signal sample of the Background physics category: its physics tag carries the settings that
+identify it (a SYNRAD sample's beam-pipe coating; a beam-gas sample's beam, mechanism and machine setting), and k tags
+remain the overlays mixed into a signal.
 
 Tags follow the draft-refine-lock lifecycle: a draft tag is editable by its owner, and a locked tag is immutable and
 production-ready — a stable reference whose meaning never changes. The whole ePIC production record, current and past

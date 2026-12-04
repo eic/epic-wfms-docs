@@ -218,6 +218,13 @@ site's adapter retains its Harvester identity and the existing Slurm
 submission path. See
 [the Perlmutter runtime](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/NERSC_PERLMUTTER.md).
 
+On both Event Service queues a range of events that fails twice in the same
+stage, simulation or reconstruction, the second time alone in fresh processes,
+is reported fatal and never dispatched again: its events are lost to the task,
+and its input file no longer fails a job's end at a time (tasks submitted from
+4 December 2026). See
+[Event Service ranges that fail every time](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_PAYLOAD.md#event-service-ranges-that-fail-every-time).
+
 The NERSC allocation monitor still closes ordinary production at 90% CPU
 allocation use. An explicitly commissioned queue remains operator-controlled:
 the balance monitor neither closes it nor promotes it to production. Science

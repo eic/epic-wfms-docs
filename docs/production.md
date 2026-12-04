@@ -115,6 +115,20 @@ dry runs do not pause tasks. The counts, thresholds and operation are
 retained on the live action stream. See the
 [task failure guard](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/CONTINUOUS_PRODUCTION.md#task-failure-guard-23-october-2026).
 
+The PanDA server and the JLab Rucio server obtain the storage tokens that
+output uploads use from CILogon. Before any work, a production job asks
+the PanDA server for a storage token at its output door; a refusal, again
+after a retry, ends the job with exit 90 before it runs its payload, and a
+job refused a token at upload ends with exit 91. A guard pause whose
+failures are mostly these refusals is recorded as a CILogon hold. Each
+front cycle, the CILogon watch requests a token itself and counts refused
+jobs. After two clean cycles in a row it resumes each task held for CILogon
+that is still paused, with no other operation on it since the hold; a task
+paused for any other reason stays paused. See
+[CILogon holds](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/CONTINUOUS_PRODUCTION.md#task-failure-guard-23-october-2026)
+and the payload's
+[storage token at the landing](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_PAYLOAD.md).
+
 An OSG glidein site whose site-wide worker failures are established
 independently of task, input or shared-service faults is excluded only by
 the people responsible for production; the production watcher presents the

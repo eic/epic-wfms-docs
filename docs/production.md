@@ -125,8 +125,10 @@ the PanDA server's token service unavailable, and count as refusals too. A
 guard pause whose failures are mostly these refusals is recorded as a
 CILogon hold. Each front cycle, the CILogon watch requests a token itself
 at every output door that takes the PanDA server's storage tokens (BNL,
-JLab, Lancaster) and counts refused jobs; a refusal at any door marks
-CILogon down. After two clean cycles in a row it resumes each task held for CILogon
+JLab, Lancaster) and counts refused jobs. CILogon is judged broken on at
+least 50 refused jobs on at least 10 nodes in a cycle, or one door refusing
+the watch's token two cycles running, never on one refusal. After two clean cycles in a row (every door issues a
+token, fewer than 5 jobs refused) it resumes each task held for CILogon
 that is still paused, with no other operation on it since the hold; a task
 paused for any other reason stays paused. See
 [CILogon holds](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/CONTINUOUS_PRODUCTION.md#task-failure-guard-23-october-2026)

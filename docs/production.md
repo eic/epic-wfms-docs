@@ -119,10 +119,14 @@ The PanDA server and the JLab Rucio server obtain the storage tokens that
 output uploads use from CILogon. Before any work, a production job asks
 the PanDA server for a storage token at its output door; a refusal, again
 after a retry, ends the job with exit 90 before it runs its payload, and a
-job refused a token at upload ends with exit 91. A guard pause whose
-failures are mostly these refusals is recorded as a CILogon hold. Each
-front cycle, the CILogon watch requests a token itself and counts refused
-jobs. After two clean cycles in a row it resumes each task held for CILogon
+job refused a token at upload ends with exit 91. Jobs of payloads before
+0.25.47 end with exit 78 instead, the pilot reporting the token refused or
+the PanDA server's token service unavailable, and count as refusals too. A
+guard pause whose failures are mostly these refusals is recorded as a
+CILogon hold. Each front cycle, the CILogon watch requests a token itself
+at every output door that takes the PanDA server's storage tokens (BNL,
+JLab, Lancaster) and counts refused jobs; a refusal at any door marks
+CILogon down. After two clean cycles in a row it resumes each task held for CILogon
 that is still paused, with no other operation on it since the hold; a task
 paused for any other reason stays paused. See
 [CILogon holds](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/CONTINUOUS_PRODUCTION.md#task-failure-guard-23-october-2026)

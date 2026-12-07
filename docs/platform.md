@@ -222,8 +222,10 @@ Outside BNL, <https://epic-devcloud.org/prod/mcp/> serves every monitor tool exc
 `ai_decide_proposal` and `epic_register_ai_assessment`, which remain internal.
 Clients use a per-user token from `/prod/account/tokens/`; swf-remote forwards
 the account identity, and state-changing tools retain swf-monitor's authority
-checks, as browser actions do. A new monitor tool is added to swf-remote's
-explicit external set in the same work unless Torre rules it internal.
+checks, as browser actions do. The relay serves every tool the monitor
+registers, so a new tool reaches outside clients when it is deployed; a tool
+that is to stay internal is named in swf-remote's internal list in the same
+work.
 The [external-access policy](https://github.com/BNLNPPS/swf-remote/blob/main/docs/live-data-access.md)
 defines the boundary.
 

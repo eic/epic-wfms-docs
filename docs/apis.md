@@ -55,17 +55,24 @@ authenticated as that person. The design is described on the
   its user. Inside the BNL perimeter the server is reached on the
   production host; the client setup document below covers both faces.
 
-The external face serves the read-only tools, 60 at the time of writing,
-plus one write, described under AI content below. Testbed control and
-production writes are served only inside BNL. The families:
+The external face serves every tool the monitor registers except two that
+remain internal, `ai_decide_proposal` and `epic_register_ai_assessment`. A
+tool added to the monitor is served there as soon as it is deployed.
+State-changing tools apply the same authority checks as browser actions,
+under the caller's account. The families:
 
 - **PanDA production** (`panda_*`): activity overview, task and job lists,
   single-job study, error summary and job diagnosis, queues, resource
   usage, and Harvester workers.
 - **Physics Configuration System** (`pcs_*`): tags, datasets and their
   provenance, production tasks and their artifacts, intake and linking.
-- **Campaigns and actions** (`epicprod_*`): campaign status and the action
-  stream.
+- **Campaigns and actions** (`epicprod_*`): campaign status, the action
+  stream, the storage record, site downtimes, and clearing an error from the
+  live screen.
+- **Testbed** (`swf_*`): system state, agents, runs, files, logs and
+  messages, workflows and their controls, and the computing-centre snapshot.
+- **What's new** (`whats_new_*`): the list of developments, one item, adding
+  and editing an item.
 - **Operational history** (`snapper_*`): the latest state, the state at a
   moment, a component's history, changes between two moments, the context
   around one, series, and cut summaries.
@@ -73,8 +80,8 @@ production writes are served only inside BNL. The families:
   and content, metadata, dataset summaries, rules and locks, replicas,
   RSEs, and account usage, read-only, for the JLab and BNL instances.
 - **AI content and proposals** (`epic_*`, `ai_*`): reading AI assessments
-  and listing proposals. `ai_propose_ping` is the one write on the external
-  face. It creates a proposal, not a ping: a dated obligation for the
+  and listing proposals. `ai_propose_ping` creates a proposal, not a ping:
+  a dated obligation for the
   alarm system is proposed, and it becomes a ping only when a person
   approves the proposal on the alarm dashboard. A ping can therefore be
   proposed in natural language at an LLM command line, from anywhere,

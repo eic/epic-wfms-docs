@@ -30,7 +30,7 @@
 
   <rect x="490" y="100" width="300" height="84" rx="8" fill="#eaeffa" stroke="#4472c4" stroke-width="2"/>
   <text x="640" y="128" text-anchor="middle" font-size="16" font-weight="bold" fill="#17365d">PanDA / JEDI — BNL</text>
-  <text x="640" y="150" text-anchor="middle" font-size="13" fill="#333333">Task → jobs, brokered to computing sites</text>
+  <text x="640" y="150" text-anchor="middle" font-size="13" fill="#333333">Task → jobs, on the queue epicprod names</text>
   <text x="640" y="169" text-anchor="middle" font-size="12.5" font-style="italic" fill="#555555">Workload management</text>
 
   <line x1="790" y1="142" x2="986" y2="142" stroke="#7f7f7f" stroke-width="1.8"/>
@@ -70,7 +70,7 @@
   <!-- Worker node -->
   <rect x="620" y="272" width="430" height="246" rx="8" fill="#fdf3e0" stroke="#bf8f00" stroke-width="2.5"/>
   <text x="835" y="298" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a1a">Worker node — production payload</text>
-  <text x="835" y="316" text-anchor="middle" font-size="12.5" font-style="italic" fill="#555555">Distributed compute: BNL, JLab, OSG, NERSC Perlmutter, Manitoba, …</text>
+  <text x="835" y="316" text-anchor="middle" font-size="12.5" font-style="italic" fill="#555555">Distributed compute: OSG, Perlmutter, Manitoba, JLab, Google Cloud</text>
 
   <rect x="645" y="332" width="380" height="50" rx="6" fill="#ffffff" stroke="#bf8f00" stroke-width="1.5"/>
   <text x="835" y="353" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#1a1a1a">Stage EVGEN input</text>

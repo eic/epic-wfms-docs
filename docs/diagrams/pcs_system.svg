@@ -40,16 +40,17 @@
   <text x="615" y="247" text-anchor="middle" font-size="14.5" fill="#2c2c66">Background (k) — an orthogonal overlay, composed into a dataset alongside the stage tags</text>
 
   <!-- Physics categories box (floating, below Physics) -->
-  <rect x="70" y="290" width="250" height="118" rx="6" fill="#eaeffa" stroke="#4472c4" stroke-width="1.6"/>
+  <rect x="70" y="290" width="250" height="130" rx="6" fill="#eaeffa" stroke="#4472c4" stroke-width="1.6"/>
   <text x="195" y="314" text-anchor="middle" font-size="16" font-weight="bold" fill="#2a4d8f">Physics categories</text>
   <text x="195" y="334" text-anchor="middle" font-size="14" font-style="italic" fill="#555">Built into the p tag number</text>
   <g font-size="14.5" fill="#333">
-    <text x="82" y="358">1  Single Particle</text>
-    <text x="82" y="377">2  DIS</text>
-    <text x="82" y="396">3  DVCS</text>
-    <text x="212" y="358">4  SIDIS</text>
-    <text x="212" y="377">5  Exclusive</text>
-    <text x="212" y="396">6  Background</text>
+    <text x="82" y="356">1  Single Particle</text>
+    <text x="82" y="374">2  DIS</text>
+    <text x="82" y="392">3  DVCS</text>
+    <text x="82" y="410">4  SIDIS</text>
+    <text x="212" y="356">5  Exclusive</text>
+    <text x="212" y="374">6  Background</text>
+    <text x="212" y="392">7  EW/BSM</text>
   </g>
 
   <!-- Composed name text (middle) -->

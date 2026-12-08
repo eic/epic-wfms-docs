@@ -24,3 +24,7 @@ The script expects `../swf-testbed/.venv` to exist and to have the MkDocs requir
 ```bash
 ../swf-testbed/.venv/bin/pip install -r requirements.txt
 ```
+
+## Slide renders
+
+`renders/` holds PNG renders of diagrams used in talks, framed to the image boxes the decks hold. After a diagram change, re-render with `scripts/render_slide_pngs.py` (headless Chromium through Playwright; the crop boxes are in the script) and replace the image in the deck.

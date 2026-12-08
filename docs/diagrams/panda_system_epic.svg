@@ -168,8 +168,8 @@
   <rect x="1150" y="660" width="320" height="240" rx="14" fill="none" stroke="#777" stroke-width="1.6" stroke-dasharray="8 6"/>
   <rect x="1220" y="676" width="180" height="46" rx="9" fill="white" stroke="#333" stroke-width="1.5"/>
   <text x="1310" y="705" text-anchor="middle" font-size="15" font-weight="bold" fill="#d97706">Harvester</text>
-  <rect x="1250" y="744" width="120" height="36" rx="8" fill="white" stroke="#333" stroke-width="1.3"/>
-  <text x="1310" y="767" text-anchor="middle" font-size="13.5" fill="#111">CE / batch</text>
+  <rect x="1235" y="744" width="150" height="36" rx="8" fill="white" stroke="#333" stroke-width="1.3"/>
+  <text x="1310" y="767" text-anchor="middle" font-size="13.5" fill="#111">CE / batch · GKE</text>
   <line x1="1310" y1="722" x2="1310" y2="744" stroke="#444" stroke-width="1.4" marker-end="url(#ah)"/>
   <line x1="1310" y1="780" x2="1310" y2="802" stroke="#444" stroke-width="1.4" marker-end="url(#ah)"/>
   <g>
@@ -180,8 +180,8 @@
     <text x="1310" y="824" text-anchor="middle" font-size="13" font-weight="bold" fill="#d97706">pilot</text>
     <text x="1399" y="824" text-anchor="middle" font-size="13" font-weight="bold" fill="#d97706">pilot</text>
   </g>
-  <text x="1310" y="860" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">BNL · JLab</text>
-  <text x="1310" y="878" text-anchor="middle" font-size="12" fill="#777">Echelon 1 facilities</text>
+  <text x="1310" y="860" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">BNL · JLab · Google Cloud</text>
+  <text x="1310" y="878" text-anchor="middle" font-size="12" fill="#777">Echelon 1 facilities · cloud</text>
 
   <!-- Server <-> Harvester control lines (one per resource) -->
   <line x1="845" y1="430" x2="340" y2="676" stroke="#444" stroke-width="1.6" marker-end="url(#ah)" marker-start="url(#ah)"/>

@@ -72,7 +72,7 @@
   <text x="230" y="320" text-anchor="middle" font-weight="bold" font-size="16" fill="#424242">Past Campaigns</text>
   <text x="230" y="338" text-anchor="middle" font-size="13" font-style="italic" fill="#666">frozen archive</text>
   <line x1="90" y1="350" x2="370" y2="350" stroke="#bdbdbd" stroke-width="1"/>
-  <text x="230" y="376" text-anchor="middle" font-size="14" font-weight="bold">25.10 · 26.02 · 26.04 …</text>
+  <text x="230" y="376" text-anchor="middle" font-size="14" font-weight="bold">… 26.04 · 26.05 · 26.06</text>
   <text x="230" y="398" text-anchor="middle" font-size="14">completed · submitted · failed</text>
   <text x="230" y="418" text-anchor="middle" font-size="14">all task params preserved</text>
   <text x="230" y="450" text-anchor="middle" font-size="14" fill="#555">Operator actions</text>
@@ -84,7 +84,7 @@
   <text x="600" y="320" text-anchor="middle" font-weight="bold" font-size="16" fill="#1b5e20">Current Campaign</text>
   <text x="600" y="338" text-anchor="middle" font-size="13" font-style="italic" fill="#388e3c">active · submission live</text>
   <line x1="460" y1="350" x2="740" y2="350" stroke="#a5d6a7" stroke-width="1"/>
-  <text x="600" y="376" text-anchor="middle" font-size="14" font-weight="bold">26.06 (running)</text>
+  <text x="600" y="376" text-anchor="middle" font-size="14" font-weight="bold">26.07 (running)</text>
   <text x="600" y="396" text-anchor="middle" font-size="14">tasks: ready → submitted</text>
   <text x="600" y="414" text-anchor="middle" font-size="14">live status from panda, rucio</text>
   <text x="600" y="432" text-anchor="middle" font-size="14">diagnostic drill-down · analytics</text>
@@ -99,7 +99,7 @@
   <text x="970" y="320" text-anchor="middle" font-weight="bold" font-size="16" fill="#0d47a1">Prepping Campaign(s)</text>
   <text x="970" y="338" text-anchor="middle" font-size="13" font-style="italic" fill="#1565c0">mutable · accepting new + clones</text>
   <line x1="830" y1="350" x2="1110" y2="350" stroke="#90caf9" stroke-width="1"/>
-  <text x="970" y="376" text-anchor="middle" font-size="14" font-weight="bold">26.07 (draft) …</text>
+  <text x="970" y="376" text-anchor="middle" font-size="14" font-weight="bold">26.12 (draft)</text>
   <text x="970" y="398" text-anchor="middle" font-size="14">tasks: draft → ready</text>
   <text x="970" y="418" text-anchor="middle" font-size="14">readiness checks</text>
   <text x="970" y="446" text-anchor="middle" font-size="14" fill="#555">Operator actions</text>
@@ -138,7 +138,7 @@
   <!-- Row 2 -->
   <rect x="400" y="738" width="230" height="60" rx="6" fill="#f8bbd0" stroke="#ad1457" stroke-width="1.4" filter="url(#shadow)"/>
   <text x="515" y="760" text-anchor="middle" font-weight="bold" font-size="15">Alarm System</text>
-  <text x="515" y="780" text-anchor="middle" font-size="13" fill="#555">Ops-specified email alarms</text>
+  <text x="515" y="780" text-anchor="middle" font-size="13" fill="#555">Alarms · pings · AI delivery</text>
 
   <rect x="655" y="738" width="230" height="60" rx="6" fill="#f8bbd0" stroke="#ad1457" stroke-width="1.4" filter="url(#shadow)"/>
   <text x="770" y="760" text-anchor="middle" font-weight="bold" font-size="15">corun-ai</text>

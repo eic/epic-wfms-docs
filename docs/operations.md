@@ -180,7 +180,9 @@ The pressure front feeds every open production queue from its first cycle. A que
 empty queue takes its first task whatever its hours, and a queue quiet for weeks restarts at the capacity it last ran
 at. The queue census keeps a 90-day memory of each queue: its ceiling is the most it ran at once in that time, and a
 queue with no finished production job in 14 days is read at its 90-day walltimes. A feed switched off with an
-automatic return comes back on when a canary probe submitted after the switch-off returns healthy.
+automatic return comes back on when a canary probe submitted after the switch-off returns healthy. A canary probe that
+no pilot starts within 12 hours makes its queue's canary verdict failing, and the front holds new work for that queue
+until the site starts work again ([site-canary implementation](https://github.com/BNLNPPS/site-canary/blob/main/docs/IMPLEMENTATION.md#policy-engine)).
 
 A person declares a queue's downtime, a window with its reason, on the queue page or with the MCP tool
 `epicprod_declare_downtime`. Shortly before and during the window production assigns the queue no new tasks, and

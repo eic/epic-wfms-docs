@@ -361,10 +361,11 @@ to see how a request progressed. Each timestamp links to the original record.
 
 Use **Recommendation** to select Keep, Defer or Retire. For example, select
 Keep and then INCLUSIVE under **Group or requestor** to see which configurations
-its convener recommended for inclusion. For requests made under an email address,
-search or filter by the part before the @. Each configuration shows the group's
-latest recommendation in the window. A campaign decision appears separately. Search the table for a
-configuration label or beam energy and bookmark the filtered page.
+its convener recommended for inclusion. The table and filter show an email
+requestor as `ana@`, with the domain omitted. Each configuration shows the
+group's latest recommendation in the window. A campaign decision appears
+separately. Search the table for a configuration label or beam energy
+and bookmark the filtered page.
 
 The operations view, epicprod-live, and physics-live select independently
 from the same log. A delivery can appear here even on a quiet day for operations.

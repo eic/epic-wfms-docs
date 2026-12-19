@@ -352,6 +352,27 @@ work and is separate from productive efficiency after the loss. See the
 
 ## Production Displays
 
+### Following physics activity
+
+Open [Logs → physics-live](https://epic-devcloud.org/prod/logs/physics-live/)
+to follow production requests, convener reviews, campaign planning, submissions,
+new files and validation results. The page opens on the last day. Select a week
+to see how a request progressed. Each timestamp links to the original record.
+
+Use **Recommendation** to select Keep, Defer or Retire. For example, select
+Keep and then INCLUSIVE under **Group or requestor** to see which configurations
+its convener recommended for inclusion. For requests made under an email address,
+search or filter by the part before the @. Each configuration shows the group's
+latest recommendation in the window. A campaign decision appears separately. Search the table for a
+configuration label or beam energy and bookmark the filtered page.
+
+The operations view, epicprod-live, and physics-live select independently
+from the same log. A delivery can appear here even on a quiet day for operations.
+Arrival counts report new file registrations. Check the campaign catalog for
+the sample's completeness.
+
+### Production dashboard
+
 The production dashboard and computing-centre room consume the same cached
 [comp snapshot](https://github.com/BNLNPPS/swf-monitor/blob/infra/baseline-v46/docs/COMP_SNAPSHOT.md).
 The feed owns operational counts, queue membership, health and notices,

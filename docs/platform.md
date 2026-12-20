@@ -62,7 +62,7 @@ The [development monitor](https://github.com/BNLNPPS/swf-monitor/blob/dev/monito
 runs separate web and MCP processes on pandaserver02. Its deployments
 and rollbacks leave the production workers running. Both instances use
 the same database and operations agent. A request submitted in development
-has the same effect as one submitted in production. The **DEV · live data**
+has the same effect as one submitted in production. The **DEV**
 menu identifies development pages and lists the running software revisions.
 
 ### Database-Backed Operational State

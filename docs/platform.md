@@ -42,7 +42,7 @@ testbed roles. The fast-processing worker layer is implemented in `swf-transform
 transformation, processing slice messages through the reconstruction payload) and `swf-panda-workers` (worker
 lifecycle coordination with iDDS and PanDA).
 
-The three core repositories (`swf-testbed`, `swf-monitor`, `swf-common-lib`) advance together on coordinated
+The four repositories (`swf-testbed`, `swf-monitor`, `swf-common-lib`, `swf-analysis`) advance together on coordinated
 branches; `swf-epicprod` is maintained on its main branch outside the coordinated set.
 
 ## Web and Database Stack
@@ -55,6 +55,15 @@ database-backed state beneath them: message history, agent state, PanDA monitori
 assessment integration. With the production domain consolidating in `swf-epicprod` — whose applications run
 installed within the monitor's envelope — the monitor's own scope returns toward its platform role: the common
 monitor, web, and database service.
+
+### Development monitor
+
+The [development monitor](https://github.com/BNLNPPS/swf-monitor/blob/dev/monitor-v50/docs/DEVELOPMENT_DEPLOYMENT.md)
+runs separate web and MCP processes on pandaserver02. Its deployments
+and rollbacks leave the production workers running. Both instances use
+the same database and operations agent. A request submitted in development
+has the same effect as one submitted in production. The **DEV · live data**
+menu identifies development pages and lists the running software revisions.
 
 ### Database-Backed Operational State
 

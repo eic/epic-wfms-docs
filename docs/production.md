@@ -372,6 +372,10 @@ from the same log. A delivery can appear here even on a quiet day for operations
 Arrival counts report new file registrations. Check the campaign catalog for
 the sample's completeness.
 
+The production dashboard's physics-live panel, above Data arrivals, counts the
+last week's activity by day and group. Select a row's label or one of its
+counts to open physics-live with that selection.
+
 ### Production dashboard
 
 The production dashboard and computing-centre room consume the same cached

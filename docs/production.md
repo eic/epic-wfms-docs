@@ -62,6 +62,13 @@ monitoring. The last and past campaigns preserve all task parameters as the arch
 arriving keeps full active presentation as a producing campaign. Pre-PCS production has been
 assimilated into past campaigns, making the catalog the complete ePIC production record.
 
+The [campaign plan](https://epic-devcloud.org/prod/pcs/plan/) has one row per physics configuration. A working group's
+convener recommends keeping, deferring or retiring it, and a physics analysis coordinator (PAC) or operations decides.
+Both continue throughout the campaign, whether it is a future campaign or the current one. A recommendation made after
+the decision leaves the decision in force and marks the row for the PACs as a change asked for. The catalog creates
+the tasks of approved rows, for a future campaign and for the current one
+([convener recommendations](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/CONTINUOUS_PRODUCTION.md#convener-recommendations)).
+
 The catalog stays complete by construction: a nightly sweep reads recent ePIC tasks from the PanDA task database,
 associates them with their catalog entries, and assimilates any production submitted outside the catalog workflow —
 creating the campaign, dataset, and task records with the physics classification derived from the task identity.

@@ -142,6 +142,13 @@ paused for any other reason stays paused. See
 and the payload's
 [storage token at the landing](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_PAYLOAD.md).
 
+A production task's submission carries no credential. From payload 0.25.49,
+in production since 23 December 2026, a job uploads and registers its output
+with tokens from the PanDA server and presents no X.509 certificate to Rucio
+or to storage. The operations scripts that register, recover or check files
+at JLab also sign in with tokens. A task submitted earlier keeps the payload
+it was submitted with.
+
 An OSG glidein site whose site-wide worker failures are established
 independently of task, input or shared-service faults is excluded only by
 the people responsible for production; the production watcher presents the

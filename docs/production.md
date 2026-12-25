@@ -218,6 +218,14 @@ account of the files and data volume each physics configuration delivered; the c
 the campaign's delivery history — the daily production yield an operator watches — alongside cumulative delivered
 totals per configuration.
 
+When a production task has ended, its output datasets are compared hourly with the jobs the task was submitted to run
+([dataset check](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_VALIDATION.md#dataset-check)). A
+missing file, two files of one job, or an entry with no file on any storage raises an alarm that names the task and
+clears when the dataset is repaired. Event Service tasks and trials are not yet covered. A job whose events crash the
+simulation crashes at every retry; a production operator can record it as an
+[accepted loss](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_RETRIES.md), with its events and the
+reason. The task's page shows the loss, and the check no longer reports that job as missing.
+
 Third-party event-generation inputs are cataloged on the same footing. EVGEN datasets in JLab Rucio are swept into the
 catalog and matched to the requests they serve, so a task's inputs and outputs are both visible beside the
 configuration that consumes and produces them. An EVGEN task reads every event of each input file: an ordinary task

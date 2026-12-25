@@ -163,7 +163,10 @@ resubmits only the work units whose outputs never arrived, so delivered data is 
 carry their own protections. Before a retry, the closed log datasets of a finished task are reopened: PanDA closes
 them when a task ends, and the jobs of a bare retry would fail their log registration. A retry is vetoed when the
 task's job sandbox is no longer in the server cache — every generated job would fail its first download — and
-resubmission is recommended instead. A nightly pass keeps the sandboxes and log-dataset lifetimes of retryable
+resubmission is recommended instead. A retry of an Event Service task is also refused when it would produce events
+a second time: when a later attempt was given the same events, or when the task is aborted and PanDA no longer holds
+its event records ([retries and reruns](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_RETRIES.md#what-each-level-needs-to-still-exist)).
+A nightly pass keeps the sandboxes and log-dataset lifetimes of retryable
 tasks alive through the retention window, and server-side retry rules bound the attempt cost of known futile
 failure classes. The alarm system carries execution conditions that need attention. The mechanics are specified in
 the [swf-epicprod JEDI integration document](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/JEDI_INTEGRATION.md).

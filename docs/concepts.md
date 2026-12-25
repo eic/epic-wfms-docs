@@ -52,8 +52,8 @@ job records are the immutable record of what actually ran.
 ```
 
 The optional segments are the background overlay tag (`k`), present when the dataset composes a background
-configuration, and the sample-variant name. A whole-task rerun appends a further optional segment, `.tryN`, to the
-name itself — the PanDA task name and the output dataset name — which is what keeps repeated submissions clash-free;
+configuration, and the sample-variant name. A rerun appends a further segment, `.tryN`, to the PanDA task name and to
+the name of each output file, which is what keeps repeated submissions clash-free;
 the catalog resolves any `.tryN` name back to the same campaign task (see logical and physical names below).
 
 The composed name states the physics configuration and carries the identity in a compact form usable in entity naming:
@@ -62,7 +62,7 @@ datasets, and the files within them. The version segment is the detector version
 describes the conditions of the produced data; campaign membership is bookkeeping and does not rename the identity.
 
 **Logical and physical names** — the composed name is the stable logical identity. Physical names append reserved
-suffixes when uniqueness requires them: `.tryN` when an entire task is deliberately rerun, and `.bN` for Rucio block
+suffixes when uniqueness requires them: `.tryN` when a task is deliberately rerun, and `.bN` for Rucio block
 subdivision of very large datasets. Parsing strips the terminal suffixes, so every physical name resolves back to its
 logical identity.
 
@@ -88,9 +88,10 @@ or failed.
 **PanDA task association** — the record of one physical PanDA submission of a campaign task, preserving the complete
 submission history on the task record. Retry is native to PanDA: failed or missing jobs are retried within the existing PanDA
 task, under the same name, and the efficient course is usually to complete the tail of the existing task.
-Deliberately rerunning an entire task — a fresh submission under a `.tryN` name with a new output namespace — is the
-production operation for the cases in-task retry cannot serve, such as a task whose recorded outcomes misstate what
-its jobs produced.
+Deliberately rerunning a task — a fresh submission under a `.tryN` name — is the production operation for the cases
+in-task retry cannot serve, such as a task whose recorded outcomes misstate what its jobs produced. The rerun writes
+into the sample's original datasets, and the files it replaces leave them (see
+[Data Products](production.md#data-products)).
 
 **Campaign** — a time-ordered grouping of production tasks, named by year and month (25.10, 26.06). Campaigns stage the
 catalog:

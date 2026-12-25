@@ -140,7 +140,7 @@ each physical submission attempt as a PanDA task association.
 
 The integration separates logical campaign task identity from physical PanDA/Rucio attempt names. The logical identity
 remains stable in PCS; physical submissions may append `.tryN` so that reruns have unique PanDA
-task names and output namespaces, and/or `.bN` to organize blocks of outputs within a task when very large tasks would
+task and output file names, and/or `.bN` to organize blocks of outputs within a task when very large tasks would
 exceed Rucio's maximum dataset size (100k files).
 
 ### iDDS

@@ -218,10 +218,20 @@ account of the files and data volume each physics configuration delivered; the c
 the campaign's delivery history — the daily production yield an operator watches — alongside cumulative delivered
 totals per configuration.
 
+A sample is one dataset per data level, whichever submissions of its task made it. A rerun writes into the original
+datasets, with its try number in each file name, `<stem>.<chunk>.tryN.eicrecon.edm4eic.root`. Each earlier file leaves
+the dataset once the file that replaces it is registered and checked, and is deleted from storage 48 hours later.
+An Event Service sample that is made again replaces the earlier files together, when the new ones hold every event.
+A rerun writes datasets of its own, under a `tryN` directory, when its jobs write to a storage where the original
+datasets have no permanent copy; it then replaces nothing. Samples rerun before 25 December 2026 keep their `tryN`
+datasets
+([where a rerun writes](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_RETRIES.md#where-a-rerun-writes)).
+
 When a production task has ended, its output datasets are compared hourly with the jobs the task was submitted to run
 ([dataset check](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_VALIDATION.md#dataset-check)). A
 missing file, two files of one job, or an entry with no file on any storage raises an alarm that names the task and
-clears when the dataset is repaired. Event Service tasks and trials are not yet covered. A job whose events crash the
+clears when the dataset is repaired. An Event Service task is compared by events: those PanDA credits against those
+its files hold. Trials are not covered. A job whose events crash the
 simulation crashes at every retry; a production operator can record it as an
 [accepted loss](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_RETRIES.md), with its events and the
 reason. The task's page shows the loss, and the check no longer reports that job as missing.

@@ -280,6 +280,16 @@ and its input file no longer fails a job's end at a time (tasks submitted from
 4 December 2026). See
 [Event Service ranges that fail every time](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_PAYLOAD.md#event-service-ranges-that-fail-every-time).
 
+Event Service simulation is seeded as the campaign's npsim jobs are, with
+npsim's event seeder on (`--random.enableEventSeed`). With EVGEN input, the
+events of a file are seeded as in one ordinary job over the whole file. A
+particle-gun unit is seeded as an npsim job of its own, with its own job seed.
+This holds for tasks submitted from 30 December 2026 with EVGEN input and from
+31 December 2026 with a particle gun. In earlier Event Service tasks, from
+25 October 2026, the event seeder was off. The seed is in the run metadata of
+every output file. See
+[Event Service event seeds](https://github.com/BNLNPPS/swf-epicprod/blob/main/docs/EPICPROD_PAYLOAD.md#event-service-event-seeds).
+
 The NERSC allocation monitor still closes ordinary production at 90% CPU
 allocation use. An explicitly commissioned queue remains operator-controlled:
 the balance monitor neither closes it nor promotes it to production. Science
